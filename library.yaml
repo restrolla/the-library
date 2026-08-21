@@ -59,6 +59,10 @@ library:
       description: Comprehensive NIH grant writing for R01, R21, DP1, R35 etc. — Specific Aims, Research Strategy, review criteria, and resubmissions.
       source: https://github.com/restrolla/skills/blob/main/nih-grant-writer/SKILL.md
 
+    - name: nextup-application-builder
+      description: Build and red-team evidence-backed ten-slide Penn NextUP translational funding proposals with SMART-GATE milestones, competition and IP analysis, budgets, editable decks, and reviewer scoring.
+      source: https://github.com/restrolla/skills/blob/main/nextup-application-builder/SKILL.md
+
     - name: nih-reporter
       description: Search NIH RePORTER database for federally-funded research projects and publications with CSV/JSON/Excel export and funding landscape analysis.
       source: https://github.com/restrolla/skills/blob/main/nih-reporter/SKILL.md
