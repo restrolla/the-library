@@ -51,6 +51,10 @@ library:
       description: Remove signs of AI-generated writing by detecting and fixing 38 patterns based on Wikipedia and AI detector research.
       source: https://github.com/restrolla/skills/blob/main/humanizer/SKILL.md
 
+    - name: hhmi-transformative-research-program
+      description: Develop literature-grounded, field-defining biological research visions and HHMI-style applications (Investigator, Freeman Hrabowski, Hanna Gray, Gilliam) from PI dossier through gap mapping, ideation, portfolio selection, Research Program writing, and reviewer red-teaming.
+      source: https://github.com/restrolla/skills/blob/main/hhmi-transformative-research-program/SKILL.md
+
     - name: nih-grant-writer
       description: Comprehensive NIH grant writing for R01, R21, DP1, R35 etc. — Specific Aims, Research Strategy, review criteria, and resubmissions.
       source: https://github.com/restrolla/skills/blob/main/nih-grant-writer/SKILL.md
@@ -70,6 +74,10 @@ library:
     - name: s10-grant-writer
       description: NIH S10 Shared Instrumentation Grant Implementation Plans (sections A-G) with automated PI research pipeline.
       source: https://github.com/restrolla/skills/blob/main/s10-grant-writer/SKILL.md
+
+    - name: science-business-plan
+      description: Build exhaustive, evidence-backed, investor-ready business plans from scientific or technical input — problem and payer validation, market sizing, competition, business model, go-to-market, finance, fundraising, and red-teaming with strict no-fabrication evidence controls.
+      source: https://github.com/restrolla/skills/blob/main/science-business-plan/SKILL.md
 
     - name: tpp-analysis
       description: R analysis pipelines for Thermal Proteome Profiling experiments — preprocessing, spline fitting, differential stats, pathway enrichment, and publication figures.
