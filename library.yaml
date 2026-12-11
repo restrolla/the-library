@@ -125,7 +125,7 @@ library:
 
     - name: boltz2-local-gpu
       description: Run Boltz-2 structure prediction on local GPUs with multi-GPU parallel dispatch, checkpointing, and result parsing. Includes the critical TensorBoard bug fix that must be applied on every run.
-      source: https://github.com/restrolla/skills/blob/main/boltz2-local-gpu/SKILL.md
+      source: https://github.com/restrolla/auto-research-agent/blob/main/skills/boltz2-local-gpu/SKILL.md
 
     - name: boltz-parcc
       description: Run Boltz-2 protein structure prediction on UPenn's PARCC Betty HPC cluster (DGX B200 GPUs, Slurm). Covers Kerberos auth including AFK-safe klist + /usr/bin/kinit -R renewal preflight, conda environment setup, Slurm job submission, monitoring, and teardown.
@@ -141,11 +141,11 @@ library:
 
     - name: mmseqs2-msa-gpu
       description: Generate multiple sequence alignments (MSAs) using MMseqs2 with GPU server mode. Batch a3m generation for structure prediction pipelines.
-      source: https://github.com/restrolla/skills/blob/main/mmseqs2-msa-gpu/SKILL.md
+      source: https://github.com/restrolla/auto-research-agent/blob/main/skills/mmseqs2-msa-gpu/SKILL.md
 
     - name: research-planning
       description: Plan a research project by decomposing it into a task DAG with dependencies, model assignments, resource estimates, and MANDATORY checks. Every plan must include code tests, scientific controls, and preflight checks including remote-HPC Kerberos/SSH auth renewal before AFK /run.
-      source: https://github.com/restrolla/skills/blob/main/research-planning/SKILL.md
+      source: https://github.com/restrolla/auto-research-agent/blob/main/skills/research-planning/SKILL.md
 
     - name: cns-paper-maker
       description: Design, critique, and upgrade biological/biomedical study architectures toward Cell, Nature, and Science standards. Covers 12-step mandatory workflow (live search, CNS pivot, causality, orthogonal validation, human anchoring, figure architecture, scoring), 10 field-specific technique stacks, 40 technique cards, anti-pattern detection, and CNS readiness scoring rubric. Includes supplementary methods from current research covering neuroscience genetics, organoids/PDX/iPSCs, GPU-accelerated workflows, novel pharmacology, and AI/virtual cell models.
