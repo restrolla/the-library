@@ -147,6 +147,10 @@ library:
       description: Plan a research project by decomposing it into a task DAG with dependencies, model assignments, resource estimates, and MANDATORY checks. Every plan must include code tests, scientific controls, and preflight checks including remote-HPC Kerberos/SSH auth renewal before AFK /run.
       source: https://github.com/restrolla/auto-research-agent/blob/main/skills/research-planning/SKILL.md
 
+    - name: model-ladder-check
+      description: Verify that every model in the autoresearch ladders, project configs, and docs exists in pi's registry, uses a valid thinking level, answers a live probe, and reads images for the vision role. Classifies failures (renamed, deprecated with the successor the provider names, HTTP 401/402/429, rate limit, empty termination) and guides the repair with parallel research subagents and live verification of every candidate.
+      source: https://github.com/restrolla/auto-research-agent/blob/main/skills/model-ladder-check/SKILL.md
+
     - name: cns-paper-maker
       description: Design, critique, and upgrade biological/biomedical study architectures toward Cell, Nature, and Science standards. Covers 12-step mandatory workflow (live search, CNS pivot, causality, orthogonal validation, human anchoring, figure architecture, scoring), 10 field-specific technique stacks, 40 technique cards, anti-pattern detection, and CNS readiness scoring rubric. Includes supplementary methods from current research covering neuroscience genetics, organoids/PDX/iPSCs, GPU-accelerated workflows, novel pharmacology, and AI/virtual cell models.
       source: https://github.com/restrolla/skills/blob/main/cns-paper-maker/SKILL.md
